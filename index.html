@@ -23,7 +23,7 @@ a{color:var(--red);text-underline-offset:3px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
 header.top{border-bottom:1px solid var(--rule)}
 .bar{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-block:14px}
-.brand{font-weight:600;font-size:17px;color:var(--ink);text-decoration:none}
+.brand{font-weight:600;font-size:17px;color:var(--ink);text-decoration:none;position:relative;top:-2px}
 nav{display:flex;flex-wrap:wrap;gap:2px 4px;font:15px Inter,system-ui,sans-serif}
 nav a{color:var(--ink);text-decoration:none;padding:10px 10px;border-radius:6px}
 nav a[aria-current]{color:var(--red);box-shadow:inset 0 -2px 0 var(--red);border-radius:0}
@@ -339,7 +339,7 @@ main{flex:1 0 auto;width:100%}
 @media(max-width:760px){nav{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
  #cvtoc{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}#cvtoc::-webkit-scrollbar{display:none}#cvtoc button{white-space:nowrap;flex:0 0 auto}}
 @media print{body{display:block;font-size:11pt}}
-@media(min-width:761px){nav a{padding:10px 7px}}@media(min-width:761px) and (max-width:900px){nav a{padding:10px 4px;font-size:14px}.bar{gap:8px}.brand{font-size:15px}.lang{padding:6px 9px}.theme{width:36px}}
+@media(min-width:761px){nav a{padding:10px 7px}}@media(min-width:1100px){header.top .wrap{max-width:calc(920px + 2*max(5vw,16px))}nav a{padding:10px 12px}}@media(min-width:761px) and (max-width:900px){nav a{padding:10px 4px;font-size:14px}.bar{gap:8px}.brand{font-size:15px}.lang{padding:6px 9px}.theme{width:36px}}
 </style><script>try{var t=localStorage.getItem("ck-theme");if(t)document.documentElement.style.colorScheme=t}catch(e){}</script></head><body><a class="skip" href="#main" data-t="skip"></a>
 <header class="top"><div class="wrap bar">
 <a class="brand" href="#home" data-t="name"></a>
