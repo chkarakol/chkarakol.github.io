@@ -327,6 +327,18 @@ header.top nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
 header.top nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #e8a29b}
 header.top #lang{color:#f3efe7;border-color:#56606a;background:transparent}
 header.top a:focus-visible,header.top button:focus-visible{outline:2px solid #e8a29b;outline-offset:2px}
+/* αισθητικές βελτιώσεις 12/12 */
+.wrap{max-width:calc(820px + 2*max(5vw,16px))}
+body{display:flex;flex-direction:column;min-height:100vh;font-size:18px}
+main{flex:1 0 auto;width:100%}
+.bio p,.course p,ol.pubs li,#talklist{font-variant-numeric:oldstyle-nums;text-wrap:pretty}
+.cv dt,.yr,#yrs button{font-variant-numeric:tabular-nums lining-nums}
+.hero{padding-block:clamp(28px,5vw,56px) clamp(16px,3vw,32px)}
+:root{--bg:light-dark(#faf7f1,#16130f);--band:light-dark(#f0eadf,#211d17);--rule:light-dark(#e2dbcf,#3a342b)}
+@media(min-width:761px){.cv dl{grid-template-columns:6em minmax(0,1fr)}.bar{flex-wrap:nowrap;gap:16px}.brand{white-space:nowrap;flex:none}nav{flex-wrap:nowrap;gap:0;overflow-x:auto;scrollbar-width:none}nav a{padding:10px 8px;white-space:nowrap}.lang{padding:6px 11px;flex:none}}
+@media(max-width:760px){nav{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+ #cvtoc{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}#cvtoc::-webkit-scrollbar{display:none}#cvtoc button{white-space:nowrap;flex:0 0 auto}}
+@media print{body{display:block;font-size:11pt}}
 </style></head><body><a class="skip" href="#main" data-t="skip"></a>
 <header class="top"><div class="wrap bar">
 <a class="brand" href="#home" data-t="name"></a>
